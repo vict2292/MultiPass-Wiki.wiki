@@ -21,9 +21,9 @@ The overall settings of the BattlePass itself.
 #### "name":
 This is the name that will be used to refer to the BattlePass in server messages as well as GUI. Usable with relevant [syntax](##Syntax:). This must be in a string (see references)
 #### "description":
-The description will be the lore of the BattlePass in its GUI showcase. Usable with relevant [syntax](##Syntax:). This must be in a "StringList" (see references).
+The description will be the lore of the BattlePass in its GUI showcase. Usable with relevant [syntax](#syntax). This must be in a "StringList" (see references).
 #### "missing-perm-description":
-This is the description that will be shown to the player if they do not have sufficient permission for the BattlePass Usable with relevant [syntax](##Syntax). This must be in a "StringList" (see config-terms).
+This is the description that will be shown to the player if they do not have sufficient permission for the BattlePass Usable with relevant [syntax](#syntax). This must be in a "StringList" (see config-terms).
 #### "missing-perm-GUI-mat":
 The Material (see references) that will be used to illustrate the BattlePass for players not having permission for it. Most be all uppercase and of type Material (see references).
 #### "permission":
@@ -42,7 +42,7 @@ Must be either "true" or "false". It makes the set amount of tiers with the defa
 These are the settings that will be applied to every tier upon running recompile or when the number of registered tiers precedes the set amount of tiers. See [link](##Tier-properties) for a walkthrough of their properties.
 ### "tiers":
 This is where tiers are configured. There should be one for every max tier from 1 to the max tier. The tier number should be underneath "tiers", after which [its properties](#Creating-and-configuring tiers) should be placed underneath.
-## Syntax:
+## Syntax
 These are keywords that you are able to use within the relevant section. You can also use ChatColor on top of everything.
 
 | Syntax  | Translations |
