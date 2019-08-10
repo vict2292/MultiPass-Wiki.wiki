@@ -33,7 +33,7 @@ Must be either "true" or "false". Determines whether or not the item will be sho
 #### "gui-mat":
 The Material (see references) that will be used to illustrate the BattlePass for players having permission for it. Must be all uppercase and of type Material (see references).
 ### "tiers-amount"
-The number of active tiers. If this value precedes the number of tiers underneath the ["tiers"-section](###"tiers":), upon runtime, the section will automatically be filled with tiers, much like the ["recompile-settings"](###"recompile-settings":).
+The number of active tiers. If this value precedes the number of tiers underneath the "tiers"-section, upon runtime, the section will automatically be filled with tiers, much like the recompile settings.
 ### "tier-gui-slots":
 How many slots must be on each page of the BattlePass. If there are fewer slots than tiers, there will be scrollable pages, otherwise just a single one.
 ### "recompile-tiers":
@@ -76,3 +76,4 @@ These are keywords that you are able to use within the relevant section. You can
 | ------------- | ------------- |
 | $player$  | The display name of the player viewing the tier  |
 | $tier$  | The tier number. Quality of life. |
+***
