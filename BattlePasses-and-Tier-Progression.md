@@ -44,6 +44,7 @@ These are the settings that will be applied to every tier upon running recompile
 This is where tiers are configured. There should be one for every max tier from 1 to the max tier. The tier number should be underneath "tiers", after which [its properties](#Creating and configuring tiers) should be placed underneath.
 ## Syntax:
 These are keywords that you are able to use within the relevant section. You can also use ChatColor on top of everything.
+
 | Syntax  | Translations |
 | ------------- | ------------- |
 | $player$  | The display name of the player viewing the tier  |
@@ -70,6 +71,7 @@ The reward is a command which will be run upon completion of the tier. Here you 
 This is the message that will be relayed to the player when they progress the tier. This can both be a title as well as a chat message, which can be configured in the [config file]().
 ## Syntax
 These are keywords that you are able to use within the relevant section. You can also use ChatColor on top of everything.
+
 | Syntax  | Translations |
 | ------------- | ------------- |
 | $player$  | The display name of the player viewing the tier  |
