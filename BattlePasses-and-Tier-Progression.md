@@ -58,9 +58,9 @@ Here is a thorough explanation of each tier property.
 ### "tiercap":
 The tiercap is the amount of XP that the player will have to gain in order to progress this tier and in turn, receive the rewards and get the player to that tier. (Example: Player gains 300 XP towards tier 45 with a tiercap of 200 and completes the tier as well as gaining 100 XP on the next. They receive the reward). This value will be 0 if not a numeral.
 ### "name":
-The name of the tier as it will be referred to in the tier-menu. Usable with relevant [syntax](##Syntax:). Must be a string (see references).
+The name of the tier as it will be referred to in the tier-menu. Usable with relevant [syntax](##Syntax). Must be a string (see references).
 ### "description":
-The description will be the lore of the tier in its GUI showcase. Usable with relevant [syntax](##Syntax:). This must be in a "StringList" (see references).
+The description will be the lore of the tier in its GUI showcase. Usable with relevant [syntax](##Syntax). This must be in a "StringList" (see references).
 ### "gui-mat":
 The Material (see references) that will be used to illustrate the tier for players having unlocked it (reached its tiercap). Must be all uppercase and of type Material (see references).
 ### "locked-mat":
