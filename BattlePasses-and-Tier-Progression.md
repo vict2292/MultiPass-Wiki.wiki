@@ -39,5 +39,8 @@ How many slots must be in each page of the BattlePass. If there are less slots t
 ### "recompile-tiers":
 Must be either "true" or "false". It makes the set amount of tiers with the default tier-settings. Can be potentially dangerous as it overrides every tier, however I do recommend running it the first time with your newly created BattlePass if you don't want to make every tier yourself. It toggles itself from true to false, after use.
 ### "recompile-settings":
-These are the settings which will be applied on every tier upon running recompile.
-#### "
+These are the settings which will be applied on every tier upon running recompile. See [link](#Creating and configuring tiers) for a walkthrough of their properties.
+### "tiers":
+This is where tiers are configured. There should be one for every max tier from 1 to the max tier. The tier number should be underneath "tiers", afterwhich [its properties](#Creating and configuring tiers) should be placed underneath.
+# Creating and configuring tiers
+When running the plugin for the very first time, with ["recompile tiers"](###"recompile-tiers":), you will see the ["tiers"](###"tiers":) section be filled with tiers up to the max amount. Beware that the plugin will not load any tiers beyond the max amount. 
