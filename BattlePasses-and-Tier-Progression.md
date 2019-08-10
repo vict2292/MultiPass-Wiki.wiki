@@ -39,9 +39,9 @@ How many slots must be on each page of the BattlePass. If there are fewer slots 
 ### "recompile-tiers":
 Must be either "true" or "false". It makes the set amount of tiers with the default tier-settings. It can be potentially dangerous as it overrides every tier, however, I do recommend running it the first time with your newly created BattlePass if you don't want to make every tier yourself. It toggles itself from true to false, after use.
 ### "recompile-settings":
-These are the settings that will be applied to every tier upon running recompile or when the number of registered tiers precedes the set amount of tiers. See [link](##Tier properties) for a walkthrough of their properties.
+These are the settings that will be applied to every tier upon running recompile or when the number of registered tiers precedes the set amount of tiers. See [link](##Tier-properties) for a walkthrough of their properties.
 ### "tiers":
-This is where tiers are configured. There should be one for every max tier from 1 to the max tier. The tier number should be underneath "tiers", after which [its properties](#Creating and configuring tiers) should be placed underneath.
+This is where tiers are configured. There should be one for every max tier from 1 to the max tier. The tier number should be underneath "tiers", after which [its properties](#Creating-and-configuring tiers) should be placed underneath.
 ## Syntax:
 These are keywords that you are able to use within the relevant section. You can also use ChatColor on top of everything.
 
