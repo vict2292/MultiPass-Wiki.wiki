@@ -1,8 +1,5 @@
 # Introduction
-Everything that has to do with BattlePass and Tier Progression uses the "tiers.yml" file.
-
-Let's start by creating our BattlePass.
-
+This page contains everything that has to do with BattlePass and Tier Progression uses the "tiers.yml" file.
 # Creating and configuring the BattlePass
 Opening the "tiers.yml" file is going to greet you with two default BattlePasses. We are now going through their properties, as to make them yours or create one yourself
 ## Setting "max-battlepasses" and getting ID
