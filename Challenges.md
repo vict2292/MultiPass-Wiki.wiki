@@ -11,7 +11,7 @@ The number of slots in the inventory used to illustrate the pool of challenges f
 ## "slots":
 These are all the different challenge slots, which is where you will be placing the challenges. Not to be confused with the inventory slots, these slots correspond to the numbers leading up to the index of ["max-challenges"](#max-challenges). How challenges are configured and setup is explained beneath.
 # Creating and configuring Challenges
-Now that we know where the challenges are supposed to go, we can proceed by creating some. Under [All Challenges](#all-challenges), you will find all of the configuration sections of each individual challenge. Here we will explore the properties of the challenge:
+Now that we know where the challenges are supposed to go, we can proceed by creating some. Under [All Challenges](#all-challenges), you will find all of the configuration sections of each challenge. Here we will explore the properties of the challenge:
 ## Challenge Type
 While this may easily be confused with the name of the challenge, this is a value that MUST remain untouched. This is an identifier for the plugin to see that a certain challenge event must be checked and it's, therefore, crucial that they are not switched around or messed with at all. This challenge type is written as "challenge$CHALLENGETYPENAME" and must be directly underneath [the "slots"-section of the challenge periods](#slots) (Example: the Block Break Challenge's challenge type is called "challenge$block-break-challenge".) after which all of the challenge properties must be located beneath that (For example, the path for the Block Break Challenge as a daily challenge in the 3rd slot should be: "daily.slots.2.challenge$block-break-challenge).
 ## Challenge properties
@@ -19,13 +19,13 @@ Here is where you're able to change and tweak properties.
 ### "name":
 The name that is given to the challenge. This can be identical to another. Relevant [syntax](#syntax) can be applied.
 ### "description":
-The description given to the challenge. It must be formatted as a String List and can apply relevant [syntax](#syntax).
+The description is given to the challenge. It must be formatted as a String List and can apply relevant [syntax](#syntax).
 ### "target":
 This is the target amount to complete the challenge. See [All Challenges](#all-challenges) for the format of each challenge's target. This value must be numeric or the challenge will be completed immediately.
 ### "reward-message":
-The message that will be relayed to the player completing the challenge upon completion. It can be either a title or a chat message determined on the [config entry](). Relevant syntax can be applied here.
+The message will be relayed to the player completing the challenge upon completion. It can be either a title or a chat message determined on the [config entry](). The relevant syntax can be applied here.
 ### "gui-mat":
-The Material which will be used in the GUI to illustrate this challenge. Must be all uppercase. See [this SpigotMC for a comprehensive list of all possible inputs](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html).
+The Material will be used in the GUI to illustrate this challenge. Must be all uppercase. See [this SpigotMC for a comprehensive list of all possible inputs](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html).
 ### "repeatable":
 It must be either true or false. This determines whether or not the challenge will be able to be continuously beaten after completion, thereby creating an always completable challenge, although it will still be reset upon [rotation time]().
 ### Specifics and unique entries
@@ -35,7 +35,7 @@ Do NOT move, remove or rename ANYTHING beneath the "all-challenges" section in t
 # All Challenges
 These are all the challenges that you can put in the active daily or weekly pool.
 ## Block Break Challenge
-This challenge is progressed by the player breaking a block. Each time a block is broken, the plugin will register one progress towards the target and add it to that players progress.
+This challenge is progressed by the player breaking a block. Each time a block is broken, the plugin will register one progress towards the target and add it to that player's progress.
 ### Template
 ~~~~yaml
      challenge$block-break-challenge:
@@ -53,7 +53,7 @@ This challenge is progressed by the player breaking a block. Each time a block i
 ### Specific materials
 If you only want to progress this challenge when the player breaks certain blocks, there is a String List located at the bottom of the Block Break Challenge properties named "specific-items". If you intend the challenge to be progressed every time the player breaks ANY block, simply write AIR as the only entry into the list. Otherwise, add [the Materials](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html) you wish the player to destroy.
 ## Block Place Challenge
-This challenge is progressed by the player placing a block. Each time a block is placed, the plugin will register one progress towards the target and add it to that players progress.
+This challenge is progressed by the player placing a block. Each time a block is placed, the plugin will register one progress towards the target and add it to that player's progress.
 ### Template
 ~~~~yaml
     challenge$block-place-challenge:
@@ -71,7 +71,7 @@ This challenge is progressed by the player placing a block. Each time a block is
 ### Specific materials
 If you only want to progress this challenge when the player places certain blocks, there is a String List located at the bottom of the Block Place Challenge properties named "specific-items". If you intend the challenge to be progressed every time the player places ANY block, simply write AIR as the only entry into the list. Otherwise, add [the Materials](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html) you wish the player to place.
 ## Level Gain Challenge
-This challenge is progressed by the player gaining and progressing a level with the in-game XP (not to be confused with gaining tiers or any other plugin-based level gain). When a player levels up, the plugin will register one progress towards the target and add it to that players progress.
+This challenge is progressed by the player gaining and progressing a level with the in-game XP (not to be confused with gaining tiers or any other plugin-based level gain). When a player levels up, the plugin will register one progress towards the target and add it to that player's progress.
 ### Template
 ~~~~yaml
     challenge$level-gain-challenge:
@@ -91,7 +91,7 @@ This challenge is progressed by the player enchanting an item in an enchantment 
     challenge$enchanment-challenge:
         name: Example
         description: 
-            - This is a template for the enchanment-challenge. $player$ has $progress$ / $target$.
+            - This is a template for the enchantment-challenge. $player$ has $progress$ / $target$.
         target: 300.0
         reward: 200.0
         reward-message: You have completed the $name$ challenge! You receive $reward$ XP toward your battle-pass.
@@ -117,7 +117,7 @@ This challenge is progressed simply by the player playing a certain amount of ti
         repeatable: false
 ~~~~
 ## Mob Kill Challenge
-This challenge is progressed by the player killing mobs. When the player kills one mob, the plugin will register one progress towards the target and add it to that players progress.
+This challenge is progressed by the player killing mobs. When the player kills one mob, the plugin will register one progress towards the target and add it to that player's progress.
 
 ### Template
 
@@ -139,7 +139,7 @@ If you only want to progress this challenge when the player kills certain mobs, 
 
 ## Player Kill Challenge
 
-This challenge is progressed by the player killing another. Each time a player is killed, the plugin will register one progress towards the target to the killer and add it to that players progress.
+This challenge is progressed by the player killing another. Each time a player is killed, the plugin will register one progress towards the target to the killer and add it to that player's progress.
 
 ### Template
 
@@ -156,7 +156,7 @@ challenge$player-kill-challenge:
 ```
 ## Flower Pot Challenge
 
-This challenge is progressed by the player potting a flower. Whenever a flower is potted, the plugin will register one progress towards the target and add it to that players progress.
+This challenge is progressed by the player potting a flower. Whenever a flower is potted, the plugin will register one progress towards the target and add it to that player's progress.
 
 ### Template
 
@@ -167,12 +167,12 @@ challenge$flower-pot-challenge:
         - This is a template for the flower-pot-challenge. $player$ has potted $progress$ / $target$ flowers.
     target: 300.0
     reward: 200.0
-    reward-message: You have completed the $name$ challenge! You recieve $reward$ XP toward your battle-pass.
+    reward-message: You have completed the $name$ challenge! You receive $reward$ XP toward your battle-pass.
     gui-mat: RED_ROSE
     repeatable: false
 ```
 ## Fishing Challenge
-This challenge is progressed by the player catching fish with a fishing rod. Whenever the player catches a fish, the plugin will register progress towards the target and add it to that players progress.
+This challenge is progressed by the player catching fish with a fishing rod. Whenever the player catches a fish, the plugin will register progress towards the target and add it to that player's progress.
 
 ### Template
 ```yaml
@@ -182,7 +182,7 @@ This challenge is progressed by the player catching fish with a fishing rod. Whe
             - This is a template for the fishing-challenge. $player$ has caught $progress$ / $target$ fish.
         target: 300.0
         reward: 200.0
-        reward-message: You have completed the $name$ challenge! You recieve $reward$ XP toward your battle-pass.
+        reward-message: You have completed the $name$ challenge! You receive $reward$ XP toward your battle-pass.
         gui-mat: RAW_FISH
         repeatable: false
         specific-items:
@@ -193,7 +193,7 @@ If you only want to progress this challenge when the player catches certain item
 
 ## Smelting Challenge
 
-This challenge is progressed by the player smelting an item in a furnace. Whenever an item is grabbed from the cooked slot of the furnace, the plugin will register the amount of items gathered to the progress towards the target and add it to that players progress.
+This challenge is progressed by the player smelting an item in a furnace. Whenever an item is grabbed from the cooked slot of the furnace, the plugin will register the number of items gathered to the progress towards the target and add it to that player's progress.
 
 ### Template
 
@@ -216,7 +216,7 @@ If you only want to progress this challenge when the player smelts certain items
 
 ## Crafting Challenge
 
-This challenge is progressed by the player crafting an item in the inventory or a crafting table. Whenever an the crafted item is grabbed from the output slot, the plugin will register the amount of items gathered to the progress towards the target and add it to that players progress.
+This challenge is progressed by the player crafting an item in the inventory or a crafting table. Whenever a crafted item is grabbed from the output slot, the plugin will register the number of items gathered to the progress towards the target and add it to that player's progress.
 
 ### Template
 
@@ -239,7 +239,7 @@ If you only want to progress this challenge when the player crafts certain items
 
 ## Travel Challenge
 
-This challenge is progressed by the player travelling a certain amount of blocks using the Minecraft Statistics. Much like the [Play Time Challenge](#play-time-challenge), checking every time the player moves can quickly become harsh on the server, so like that, this challenge is checked using the [runtime value in the config]() which decides how often (in [ticks](https://minecraft.gamepedia.com/Tick)) the plugin checks for the amount of travelled blocks and adds that add it to [the players progress]() towards the target. The progress is measured in meters (blocks).
+This challenge is progressed by the player traveling a certain amount of blocks using the Minecraft Statistics. Much like the [Play Time Challenge](#play-time-challenge), checking every time the player moves can quickly become harsh on the server, so like that, this challenge is checked using the [runtime value in the config]() which decides how often (in [ticks](https://minecraft.gamepedia.com/Tick)) the plugin checks for the number of traveled blocks and adds that add it to [the players progress]() towards the target. The progress is measured in meters (blocks).
 
 ### Template
 
@@ -284,3 +284,6 @@ In this challenge, you can and must define what type of movement the plugin shou
 
 ## What does "index" or "index of" mean?
 When referring to every number leading to the index of a number, I'm referring to a list of numbers up until said number minus 1. (Example: The index of the number 9 is 8, meaning that every number leading to that index is 0,1,2,3,4,5,6,7,8.
+
+## What is player progress and where is it stored?
+When progressing a challenge, the amount of progress will be added to the _data.yml_ file, which is where it will be stored for use.
