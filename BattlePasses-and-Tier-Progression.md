@@ -16,19 +16,19 @@ If you've got the default "tiers.yml" file, this is where it gets handy since yo
 ### "battlepass-settings":
 The overall settings of the BattlePass itself.
 #### "name":
-This is the name that will be used to refer to the BattlePass in server messages as well as GUI. Usable with relevant [syntax](##Syntax:). This must be in a string (see references)
+This is the name that will be used to refer to the BattlePass in server messages as well as GUI. Usable with relevant [syntax](#battlepass-syntax). 
 #### "description":
-The description will be the lore of the BattlePass in its GUI showcase. Usable with relevant [syntax](#syntax). This must be in a "StringList" (see references).
+The description will be the lore of the BattlePass in its GUI showcase. It must be formatted as a String List and can apply relevant [syntax](#battlepass-syntax).
 #### "missing-perm-description":
-This is the description that will be shown to the player if they do not have sufficient permission for the BattlePass Usable with relevant [syntax](#syntax). This must be in a "StringList" (see config-terms).
+This is the description that will be shown to the player if they do not have sufficient permission for the BattlePass. It must be formatted as a String List and can apply relevant [syntax](#battlepass-syntax).
 #### "missing-perm-GUI-mat":
-The Material (see references) that will be used to illustrate the BattlePass for players not having permission for it. Most be all uppercase and of type Material (see references).
+The [Material](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html) that will be used to illustrate the BattlePass for players not having permission for it. Most be all uppercase.
 #### "permission":
 The required permission to open and progress this BattlePass.
 #### "enchanted":
 Must be either "true" or "false". Determines whether or not the item will be shown as enchanted in its GUI showcase.
 #### "gui-mat":
-The Material (see references) that will be used to illustrate the BattlePass for players having permission for it. Must be all uppercase and of type Material (see references).
+The [Material](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html) that will be used to illustrate the BattlePass for players having permission for it. Must be all uppercase.
 ### "tiers-amount"
 The number of active tiers. If this value precedes the number of tiers underneath the "tiers"-section, upon runtime, the section will automatically be filled with tiers, much like the recompile settings.
 ### "tier-gui-slots":
@@ -39,38 +39,38 @@ Must be either "true" or "false". It makes the set amount of tiers with the defa
 These are the settings that will be applied to every tier upon running recompile or when the number of registered tiers precedes the set amount of tiers. See [link](##Tier-properties) for a walkthrough of their properties.
 ### "tiers":
 This is where tiers are configured. There should be one for every max tier from 1 to the max tier. The tier number should be underneath "tiers", after which [its properties](#Creating-and-configuring tiers) should be placed underneath.
-## Syntax
+## BattlePass Syntax
 These are keywords that you are able to use within the relevant section. You can also use ChatColor on top of everything.
 
 | Syntax  | Translations |
 | ------------- | ------------- |
-| $player$  | The display name of the player viewing the tier  |
-| $progress$  | The amount of XP the player has towards the tier |
-| $tier$  | The current tier of the player |
+| $player$  | The display name of the player viewing the tier. |
+| $progress$  | The amount of XP the player has towards the tier. |
+| $tier$  | The current tier of the player. |
 # Creating and configuring tiers
-When running the plugin for the very first time, with ["recompile tiers"](###"recompile-tiers":), you will see the ["tiers"](###"tiers":) section be filled with tiers up to the max amount. Here you can see each and every tier and change each and every single of their properties.
+When running the plugin for the very first time (with "recompile-tiers" as true), you will see the "tiers"-section be filled with tiers up to the max amount. Here you can see each and every tier and change each and every single of their properties.
 
 ## Tier properties
 Here is a thorough explanation of each tier property.
 ### "tiercap":
 The tiercap is the amount of XP that the player will have to gain in order to progress this tier and in turn, receive the rewards and get the player to that tier. (Example: Player gains 300 XP towards tier 45 with a tiercap of 200 and completes the tier as well as gaining 100 XP on the next. They receive the reward). This value will be 0 if not a numeral.
 ### "name":
-The name of the tier as it will be referred to in the tier-menu. Usable with relevant [syntax](##Syntax). Must be a string (see references).
+The name of the tier as it will be referred to in the tier-menu. Usable with relevant [syntax](#tier-syntax). Must be a string (see references).
 ### "description":
-The description will be the lore of the tier in its GUI showcase. Usable with relevant [syntax](##Syntax). This must be in a "StringList" (see references).
+The description will be the lore of the tier in its GUI showcase. Usable with relevant [syntax](#tier-syntax). 
 ### "gui-mat":
-The Material (see references) that will be used to illustrate the tier for players having unlocked it (reached its tiercap). Must be all uppercase and of type Material (see references).
+The [Material](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html) that will be used to illustrate the tier for players having unlocked it (reached its tiercap). Must be all uppercase.
 ### "locked-mat":
-The Material (see references) that will be used to illustrate the tier for players who haven't unlocked it. Must be all uppercase and of type Material (see references).
+The [Material](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html) that will be used to illustrate the tier for players who haven't unlocked it. Must be all uppercase and of type Material (see references).
 ### "reward":
 The reward is a command which will be run upon completion of the tier. Here you can put in any command and use relevant syntax to add complexity.
 ### "reward-message":
 This is the message that will be relayed to the player when they progress the tier. This can both be a title as well as a chat message, which can be configured in the [config file]().
-## Syntax
+## Tier Syntax
 These are keywords that you are able to use within the relevant section. You can also use ChatColor on top of everything.
 
 | Syntax  | Translations |
 | ------------- | ------------- |
-| $player$  | The display name of the player viewing the tier  |
+| $player$  | The display name of the player viewing the tier. |
 | $tier$  | The tier number. Quality of life. |
 ***
