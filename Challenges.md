@@ -27,7 +27,7 @@ The message will be relayed to the player completing the challenge upon completi
 ### "gui-mat":
 The [Material](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html) will be used in the GUI to illustrate this challenge. Must be all uppercase.
 ### "repeatable":
-It must be either true or false. This determines whether or not the challenge will be able to be continuously beaten after completion, thereby creating an always completable challenge, although it will still be reset upon [rotation time]().
+It must be either true or false. This determines whether or not the challenge will be able to be continuously beaten after completion, thereby creating an always completable challenge, although it will still be reset upon [rotation time](https://github.com/vict2292/BattlePass/wiki/Configs#runnable-and-rotations).
 ### Specifics and unique entries
 In a lot of cases, these previously mentioned properties aren't all the challenges entail. There may be another one listed below everything else. What these entries mean will be explored under the corresponding challenge in [All Challenges](#all-challenges).
 ## Important!!!
