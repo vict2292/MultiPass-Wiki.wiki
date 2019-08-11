@@ -171,6 +171,26 @@ challenge$flower-pot-challenge:
     gui-mat: RED_ROSE
     repeatable: false
 ```
+## Fishing Challenge
+This challenge is progressed by the player catching fish with a fishing rod. Whenever the player catches a fish, the plugin will register progress towards the target and add it to that players progress.
+
+### Template
+````yaml
+    challenge$fishing-challenge:
+        name: Example
+        description:
+            - This is a template for the fishing-challenge. $player$ has caught $progress$ / $target$ fish.
+        target: 300.0
+        reward: 200.0
+        reward-message: You have completed the $name$ challenge! You recieve $reward$ XP toward your battle-pass.
+        gui-mat: RAW_FISH
+        repeatable: false
+        specific-items:
+            - AIR
+```
+### Specific items
+If you only want to progress this challenge when the player catches certain items, there is a String List located at the bottom of the Fishing Challenge properties named "specific-items". If you intend the challenge to be progressed every time the player catches ANY item, simply write AIR as the only entry into the list. Otherwise, add [the Material](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html) you wish the player to catch.
+
 ## Smelting Challenge
 
 This challenge is progressed by the player smelting an item in a furnace. Whenever an item is grabbed from the cooked slot of the furnace, the plugin will register the amount of items gathered to the progress towards the target and add it to [that players progress]().
@@ -243,6 +263,22 @@ challenge$travel-challenge:
 In this challenge, you can and must define what type of movement the plugin should listen for. There are a bunch of different movement-based statistics.
 
 #### Movement-based Statistics:
+
+| Statistics              | Descriptions                    |
+| ----------------------- | ------------------------------- |
+| BOAT_ONE_CM             | Travel in a boat                |
+| CLIMB_ONE_CM            | Travel by climbing              |
+| CROUCH_ONE_CM           | Travel while sneaking           |
+| FALL_ONE_CM             | Travel while falling            |
+| FLY_ONE_CM              | Travel while flying             |
+| HORSE_ONE_CM            | Travel while riding on a horse  |
+| MINECART_ONE_CM         | Travel in a minecart            |
+| PIG_ONE_CN              | Travel while riding on a pig    |
+| SPRINT_ONE_CM           | Travel while sprinting          |
+| SWIM_ONE_CM             | Travel while swimming           |
+| WALK_ON_WATER_ONE_CM    | Travel while walking on water   |
+| WALK_ONE_CM             | Travel while walking            |
+| WALK_UNDER_WATER_ONE_CM | Travel while walking underwater |
 
 
 
