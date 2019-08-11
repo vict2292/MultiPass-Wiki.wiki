@@ -175,7 +175,7 @@ challenge$flower-pot-challenge:
 This challenge is progressed by the player catching fish with a fishing rod. Whenever the player catches a fish, the plugin will register progress towards the target and add it to that players progress.
 
 ### Template
-````yaml
+```yaml
     challenge$fishing-challenge:
         name: Example
         description:
