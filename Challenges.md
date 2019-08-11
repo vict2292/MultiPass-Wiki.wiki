@@ -35,7 +35,7 @@ Do NOT move, remove or rename ANYTHING beneath the "all-challenges" section in t
 # All Challenges
 These are all the challenges that you can put in the active daily or weekly pool.
 ## Block Break Challenge
-This challenge is progressed by the player breaking a block. Each time a block is broken, the plugin will register one progress towards the target and add it to [that players progress]().
+This challenge is progressed by the player breaking a block. Each time a block is broken, the plugin will register one progress towards the target and add it to that players progress.
 ### Template
 ~~~~yaml
      challenge$block-break-challenge:
@@ -53,7 +53,7 @@ This challenge is progressed by the player breaking a block. Each time a block i
 ### Specific materials
 If you only want to progress this challenge when the player breaks certain blocks, there is a String List located at the bottom of the Block Break Challenge properties named "specific-items". If you intend the challenge to be progressed every time the player breaks ANY block, simply write AIR as the only entry into the list. Otherwise, add [the Materials](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html) you wish the player to destroy.
 ## Block Place Challenge
-This challenge is progressed by the player placing a block. Each time a block is placed, the plugin will register one progress towards the target and add it to [that players progress]().
+This challenge is progressed by the player placing a block. Each time a block is placed, the plugin will register one progress towards the target and add it to that players progress.
 ### Template
 ~~~~yaml
     challenge$block-place-challenge:
@@ -71,7 +71,7 @@ This challenge is progressed by the player placing a block. Each time a block is
 ### Specific materials
 If you only want to progress this challenge when the player places certain blocks, there is a String List located at the bottom of the Block Place Challenge properties named "specific-items". If you intend the challenge to be progressed every time the player places ANY block, simply write AIR as the only entry into the list. Otherwise, add [the Materials](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html) you wish the player to place.
 ## Level Gain Challenge
-This challenge is progressed by the player gaining and progressing a level with the in-game XP (not to be confused with gaining tiers or any other plugin-based level gain). When a player levels up, the plugin will register one progress towards the target and add it to [that players progress]().
+This challenge is progressed by the player gaining and progressing a level with the in-game XP (not to be confused with gaining tiers or any other plugin-based level gain). When a player levels up, the plugin will register one progress towards the target and add it to that players progress.
 ### Template
 ~~~~yaml
     challenge$level-gain-challenge:
@@ -85,7 +85,7 @@ This challenge is progressed by the player gaining and progressing a level with 
         repeatable: false
 ~~~~
 ## Enchantment Challenge
-This challenge is progressed by the player enchanting an item in an enchantment table. When a player enchants, the plugin will register one progress towards the target and add it to [that players progress]().
+This challenge is progressed by the player enchanting an item in an enchantment table. When a player enchants, the plugin will register one progress towards the target and add it to that players progress.
 ### Template
 ~~~~yaml
     challenge$enchanment-challenge:
@@ -117,7 +117,7 @@ This challenge is progressed simply by the player playing a certain amount of ti
         repeatable: false
 ~~~~
 ## Mob Kill Challenge
-This challenge is progressed by the player killing mobs. When the player kills one mob, the plugin will register one progress towards the target and add it to [that players progress]().
+This challenge is progressed by the player killing mobs. When the player kills one mob, the plugin will register one progress towards the target and add it to that players progress.
 
 ### Template
 
@@ -139,7 +139,7 @@ If you only want to progress this challenge when the player kills certain mobs, 
 
 ## Player Kill Challenge
 
-This challenge is progressed by the player killing another. Each time a player is killed, the plugin will register one progress towards the target to the killer and add it to [that players progress]().
+This challenge is progressed by the player killing another. Each time a player is killed, the plugin will register one progress towards the target to the killer and add it to that players progress.
 
 ### Template
 
@@ -156,7 +156,7 @@ challenge$player-kill-challenge:
 ```
 ## Flower Pot Challenge
 
-This challenge is progressed by the player potting a flower. Whenever a flower is potted, the plugin will register one progress towards the target and add it to [that players progress]().
+This challenge is progressed by the player potting a flower. Whenever a flower is potted, the plugin will register one progress towards the target and add it to that players progress.
 
 ### Template
 
@@ -193,7 +193,7 @@ If you only want to progress this challenge when the player catches certain item
 
 ## Smelting Challenge
 
-This challenge is progressed by the player smelting an item in a furnace. Whenever an item is grabbed from the cooked slot of the furnace, the plugin will register the amount of items gathered to the progress towards the target and add it to [that players progress]().
+This challenge is progressed by the player smelting an item in a furnace. Whenever an item is grabbed from the cooked slot of the furnace, the plugin will register the amount of items gathered to the progress towards the target and add it to that players progress.
 
 ### Template
 
@@ -216,7 +216,7 @@ If you only want to progress this challenge when the player smelts certain items
 
 ## Crafting Challenge
 
-This challenge is progressed by the player crafting an item in the inventory or a crafting table. Whenever an the crafted item is grabbed from the output slot, the plugin will register the amount of items gathered to the progress towards the target and add it to [that players progress]().
+This challenge is progressed by the player crafting an item in the inventory or a crafting table. Whenever an the crafted item is grabbed from the output slot, the plugin will register the amount of items gathered to the progress towards the target and add it to that players progress.
 
 ### Template
 
@@ -279,8 +279,6 @@ In this challenge, you can and must define what type of movement the plugin shou
 | WALK_ON_WATER_ONE_CM    | Travel while walking on water   |
 | WALK_ONE_CM             | Travel while walking            |
 | WALK_UNDER_WATER_ONE_CM | Travel while walking underwater |
-
-
 
 # FAQ
 
