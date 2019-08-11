@@ -7,7 +7,7 @@ The "max-battlepasses"-section at the top is important to registering BattlePass
 
 "max-battlepasses" can be any value multiplied by 9, which is not smaller than 9 or greater than 54 (9,18,27,36,45,54). This determines the size of the BattlePass inventory, which is why you would most likely not want to make "max-battlepasses" 54 and then only use a couple of BattlePasses.
 
-You set the ID by simply writing the ID underneath "active-battlepasses" (see here for editing). If your ID is 6 then the path should be "active-battlepasses.6". Remember to put in a colon.
+You set the ID by simply writing the ID underneath "active-battlepasses". If your ID is 6 then the path should be "active-battlepasses.6". Remember to put in a colon.
 
 Now that you've chosen the ID we need to start looking at the contents of a BattlePass.
 
@@ -36,9 +36,9 @@ How many slots must be on each page of the BattlePass. If there are fewer slots 
 ### "recompile-tiers":
 Must be either "true" or "false". It makes the set amount of tiers with the default tier-settings. It can be potentially dangerous as it overrides every tier, however, I do recommend running it the first time with your newly created BattlePass if you don't want to make every tier yourself. It toggles itself from true to false, after use.
 ### "recompile-settings":
-These are the settings that will be applied to every tier upon running recompile or when the number of registered tiers precedes the set amount of tiers. See [link](##Tier-properties) for a walkthrough of their properties.
+These are the settings that will be applied to every tier upon running recompile or when the number of registered tiers precedes the set amount of tiers. See [Tier Properties](#tier-properties) for a walkthrough of their properties.
 ### "tiers":
-This is where tiers are configured. There should be one for every max tier from 1 to the max tier. The tier number should be underneath "tiers", after which [its properties](#Creating-and-configuring tiers) should be placed underneath.
+This is where tiers are configured. There should be one for every max tier from 1 to the max tier. The tier number should be underneath "tiers", after which [its properties](#creating-and-configuring tiers) should be placed underneath.
 ## BattlePass Syntax
 These are keywords that you are able to use within the relevant section. You can also use ChatColor on top of everything.
 
@@ -49,23 +49,22 @@ These are keywords that you are able to use within the relevant section. You can
 | $tier$  | The current tier of the player. |
 # Creating and configuring tiers
 When running the plugin for the very first time (with "recompile-tiers" as true), you will see the "tiers"-section be filled with tiers up to the max amount. Here you can see each and every tier and change each and every single of their properties.
-
 ## Tier properties
 Here is a thorough explanation of each tier property.
 ### "tiercap":
 The tiercap is the amount of XP that the player will have to gain in order to progress this tier and in turn, receive the rewards and get the player to that tier. (Example: Player gains 300 XP towards tier 45 with a tiercap of 200 and completes the tier as well as gaining 100 XP on the next. They receive the reward). This value will be 0 if not a numeral.
 ### "name":
-The name of the tier as it will be referred to in the tier-menu. Usable with relevant [syntax](#tier-syntax). Must be a string (see references).
+The name of the tier as it will be referred to in the tier-menu. Usable with relevant [syntax](#tier-syntax).
 ### "description":
-The description will be the lore of the tier in its GUI showcase. Usable with relevant [syntax](#tier-syntax). 
+The description will be the lore of the tier in its GUI showcase. Usable with relevant [syntax](#tier-syntax) and must be a String List.
 ### "gui-mat":
 The [Material](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html) that will be used to illustrate the tier for players having unlocked it (reached its tiercap). Must be all uppercase.
 ### "locked-mat":
-The [Material](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html) that will be used to illustrate the tier for players who haven't unlocked it. Must be all uppercase and of type Material (see references).
+The [Material](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html) that will be used to illustrate the tier for players who haven't unlocked it. Must be all uppercase and of type Material.
 ### "reward":
-The reward is a command which will be run upon completion of the tier. Here you can put in any command and use relevant syntax to add complexity.
+The reward is a command which will be run upon completion of the tier. Here you can put in any command and use relevant [syntax](#tier-syntax) to add complexity.
 ### "reward-message":
-This is the message that will be relayed to the player when they progress the tier. This can both be a title as well as a chat message, which can be configured in the [config file]().
+This is the message that will be relayed to the player when they progress the tier. This can both be a title as well as a chat message, which can be configured in the [config file](https://github.com/vict2292/BattlePass/wiki/Configs#message-types-and-titles).
 ## Tier Syntax
 These are keywords that you are able to use within the relevant section. You can also use ChatColor on top of everything.
 
