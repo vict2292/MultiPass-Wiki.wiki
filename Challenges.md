@@ -25,7 +25,7 @@ This is the target amount to complete the challenge. See [All Challenges](#all-c
 ### "reward-message":
 The message will be relayed to the player completing the challenge upon completion. It can be either a title or a chat message determined on the [config entry](). The relevant syntax can be applied here.
 ### "gui-mat":
-The Material will be used in the GUI to illustrate this challenge. Must be all uppercase. See [this SpigotMC for a comprehensive list of all possible inputs](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html).
+The [Material](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html) will be used in the GUI to illustrate this challenge. Must be all uppercase.
 ### "repeatable":
 It must be either true or false. This determines whether or not the challenge will be able to be continuously beaten after completion, thereby creating an always completable challenge, although it will still be reset upon [rotation time]().
 ### Specifics and unique entries
