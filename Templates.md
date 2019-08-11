@@ -175,7 +175,7 @@ all-challenges:
             - CROUCH_ONE_CM
             - SPRINT_ONE_CM
 ```
-# config.yml
+# tiers.yml
 ```yaml
 max-battlepasses: 9.0
 active-battlepasses:
@@ -251,4 +251,70 @@ battlepass-template:
             default-reward: 'bbpoof $player$'
             default-reward-message: You completed level $tier$ in the $pass$!
         tiers:
+```
+# config.yml
+```yaml
+runnable-interval: 12000
+gui-settings:
+    daily-challenge:
+        button-name: Daily Challenges
+        button-lore: $daily-challenges$.
+        button-material: BOOK
+        enchanted: false
+    weekly-challenge:
+        button-name: Weekly Challenges
+        button-lore: $weekly-challenges$.
+        button-material: BOOK
+        enchanted: false
+    tiers:
+        button-name: Tiers
+        button-lore: 
+            - View the different BattlePasses and your progression.
+        button-material: GOLD_NUGGET
+        enchanted: true
+    backward-button:
+        name: Backward
+        lore: 
+            - Go one page to the left.
+        gui-mat: ARROW
+    forward-button:
+        name: Forward
+        lore: 
+            - Go one page to the right.
+        gui-mat: ARROW
+titles:
+    fade-in-time: 0.5
+    fade-out-time: 0.5
+    showTime: 3.0
+rotation:
+    daily:
+        rotations-minute: 0
+        rotation-hour: 20
+    weekly:
+        rotation-minute: 0
+        rotation-hour: 20
+        rotation-day: SUNDAY
+tier-complete-message-type: TITLE
+challenge-complete-message-type: CHAT
+commands:
+    admin:
+        bpadd:
+            message: Added $add-progress$ to $player$! 
+            help: Command not formatted correctly. Should be either '/bpadd <progress> <pass-id>' for you as target, or '/bpadd <player> <progress> <pass-id>' for target player. ('/bpcheck' to view all BattlePasses and their respective IDs).
+            battle-pass-id-not-found: The ID provided does not refer to any BattlePasses.
+            target-receive-message: $player$ has sent you $add-progress$ progression towards the $pass$!
+        bpreload:
+            message: Reloading the configs
+        bppoof:
+            message: Poof! 
+    user:
+        bp:
+            message: 
+        bpcheck:
+            message: The active BattlePasses and their retrospective IDs are:
+        bpopen:
+            message:
+            help: Command not formatted correctly. Should be '/bpcheck <pass-id>' ('/bpcheck' to view all BattlePasses and their respective IDs)
+            missing-permission: $player$ does not own $pass$ with the ID $pass-id.
+            battle-pass-id-not-found: The ID provided does not refer to any BattlePasses.
 ```
