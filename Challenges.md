@@ -280,6 +280,18 @@ In this challenge, you can and must define what type of movement the plugin shou
 | WALK_ONE_CM             | Travel while walking            |
 | WALK_UNDER_WATER_ONE_CM | Travel while walking underwater |
 
+# Syntax
+These are keywords that you are able to use within the relevant section. You can also use ChatColor on top of everything.
+
+| Syntax     | Translations                                                 |
+| ---------- | ------------------------------------------------------------ |
+| $player$   | The player that is viewing, or completing the challenge.     |
+| $progress$ | The amount of progress the player has towards the challenge target. |
+| $target$   | The target value of the challenge.                           |
+| $name$     | The name of the challenge.                                   |
+| $reward$   | The reward command of the challenge.                         |
+
+
 # FAQ
 
 ## What does "index" or "index of" mean?
