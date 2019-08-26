@@ -10,7 +10,7 @@ Commands are separated into an admin and a user pool. The "config properties"-he
 
 ### /bpreload
 
-**Usage:** /<command>
+**Usage:** /\<command>
 
 **Description:** Reloads the configs. A restart is better, but for small changes to the config, it can be handy.
 
@@ -24,9 +24,9 @@ The message which will be sent to the player upon correct execution. ChatColor c
 
 ### /bpadd
 
-**Usage:** /<command> <progress> <pass-id>, /<command> <player> <progress> <pass-id>
+**Usage:** /\<command> \<progress> \<pass-id>, /\<command> \<player> \<progress> \<pass-id>
 
-**Description:** Adds <progress> amount of progress to a player to the BattlePass with the ID <pass-id>. If a player is not specified, it will default the casting player and add progress to them.
+**Description:** Adds \<progress> amount of progress to a player to the BattlePass with the ID \<pass-id>. If a player is not specified, it will default the casting player and add progress to them.
 
 **Permission:** bp.admin
 
@@ -46,7 +46,7 @@ The message that will be sent to the player upon trying to add progress to a Bat
 
 ###### "target-receive-message":
 
-The message sent to <player> after command execution. ChatColor can be applied as well as relevant syntax. 
+The message sent to \<player> after command execution. ChatColor can be applied as well as relevant syntax. 
 
 ##### <u>Syntax:</u>
 
@@ -57,9 +57,9 @@ The message sent to <player> after command execution. ChatColor can be applied a
 
 ### /bppoof
 
-**Usage:** /<command> <player>
+**Usage:** /\<command> \<player>
 
-**Description:** Sends the 'poof' message to <player>. Used as a template in the tier rewards.
+**Description:** Sends the 'poof' message to \<player>. Used as a template in the tier rewards.
 
 **Permission:** bp.admin
 
@@ -69,11 +69,31 @@ The message sent to <player> after command execution. ChatColor can be applied a
 
 The message which will be sent to the player upon correct execution. ChatColor can be applied.
 
+### /bprotate
+
+**Usage:** /\<command> \<period>, /\<command> \<period> \<period>
+
+**Description:** Forcibly clears the given periods' progress much like the [periodic rotates]().
+
+**Permission:** bp.admin
+
+**Periods:** 'daily', 'weekly' (any case, without quotations).
+
+**<u>Config properties:</u>**
+
+###### "message":
+
+The message which will be sent to the player upon correct execution. ChatColor can be applied.
+
+###### "no-periods-granted":
+
+The message which will be sent to the player upon not providing any periods.
+
 ## User
 
 ### /bp
 
-**Usage:** /<command>
+**Usage:** /\<command>
 
 **Description:** Opens the BattlePass GUI.
 
@@ -87,7 +107,7 @@ The message which will be sent to the player upon correct execution. ChatColor c
 
 ### /bpcheck
 
-**Usage:** /<command>
+**Usage:** /\<command>
 
 **Description:** Shows each and every active BattlePass and their id's. Useful for using commands that require the pass-id's.
 
@@ -101,9 +121,9 @@ The message which will be sent to the player upon correct execution. ChatColor c
 
 ### /bpopen
 
-**Usage:** /<command> <pass-id>
+**Usage:** /\<command> \<pass-id>
 
-**Description:** Opens the BattlePass with the ID <pass-id>. Only usable to a player that has said BattlePass.
+**Description:** Opens the BattlePass with the ID \<pass-id>. Only usable to a player that has said BattlePass.
 
 **Permission:** bp.user
 
