@@ -172,8 +172,6 @@ all-challenges:
         repeatable: false
         movement-statistics:
             - WALK_ONE_CM
-            - CROUCH_ONE_CM
-            - SPRINT_ONE_CM
 ```
 # tiers.yml
 ```yaml

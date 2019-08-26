@@ -38,17 +38,17 @@ These are all the challenges that you can put in the active daily or weekly pool
 This challenge is progressed by the player breaking a block. Each time a block is broken, the plugin will register one progress towards the target and add it to that player's progress.
 ### Template
 ~~~~yaml
-     challenge$block-break-challenge:
-        name: Example
+    challenge$block-break-challenge:
+        name: "&2Example"
         description: 
-            - This is a template for a blockbreakchallenge. $player$ has $progress$ / $target$.
+            - "&2This is a template for a blockbreakchallenge. $player$ has $progress$ / $target$."
         target: 300.0
         reward: 200.0
-        reward-message: You have completed the $name$ challenge! You receive $reward$ XP toward your battle-pass.
+        reward-message: "&2You have completed the $name$ challenge! You receive $reward$ XP toward your battle-pass."
         gui-mat: STONE_PICKAXE
         repeatable: false
         specific-items:
-            - AIR	
+            - AIR
 ~~~~
 ### Specific materials
 If you only want to progress this challenge when the player breaks certain blocks, there is a String List located at the bottom of the Block Break Challenge properties named "specific-items". If you intend the challenge to be progressed every time the player breaks ANY block, simply write AIR as the only entry into the list. Otherwise, add [the Materials](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html) you wish the player to destroy.
@@ -56,17 +56,17 @@ If you only want to progress this challenge when the player breaks certain block
 This challenge is progressed by the player placing a block. Each time a block is placed, the plugin will register one progress towards the target and add it to that player's progress.
 ### Template
 ~~~~yaml
-    challenge$block-place-challenge:
-        name: Example
+challenge$block-place-challenge:
+        name: "&2Example"
         description: 
-            - This is a template for a block-place-challenge. $player$ has $progress$ / $target$.
+            - "&2This is a template for a block-place-challenge. $player$ has $progress$ / $target$."
         target: 300.0
         reward: 200.0
-        reward-message: You have completed the $name$ challenge! You receive $reward$ XP toward your battle-pass.
+        reward-message: "&2You have completed the $name$ challenge! You receive $reward$ XP toward your battle-pass."
         gui-mat: STONE
         repeatable: false
         specific-items:
-            - AIR	
+            - AIR
 ~~~~
 ### Specific materials
 If you only want to progress this challenge when the player places certain blocks, there is a String List located at the bottom of the Block Place Challenge properties named "specific-items". If you intend the challenge to be progressed every time the player places ANY block, simply write AIR as the only entry into the list. Otherwise, add [the Materials](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html) you wish the player to place.
@@ -75,12 +75,12 @@ This challenge is progressed by the player gaining and progressing a level with 
 ### Template
 ~~~~yaml
     challenge$level-gain-challenge:
-        name: Example
+        name: "&2Example"
         description: 
-            - This is a template for a level-gain-challenge. $player$ has $progress$ / $target$.
+            - "&2This is a template for a level-gain-challenge. $player$ has $progress$ / $target$."
         target: 300.0
         reward: 200.0
-        reward-message: You have completed the $name$ challenge! You receive $reward$ XP toward your battle-pass.
+        reward-message: "&2You have completed the $name$ challenge! You receive $reward$ XP toward your battle-pass."
         gui-mat: EXP_BOTTLE
         repeatable: false
 ~~~~
@@ -88,13 +88,13 @@ This challenge is progressed by the player gaining and progressing a level with 
 This challenge is progressed by the player enchanting an item in an enchantment table. When a player enchants, the plugin will register one progress towards the target and add it to that players progress.
 ### Template
 ~~~~yaml
-    challenge$enchanment-challenge:
-        name: Example
+challenge$enchanment-challenge:
+        name: "&2Example"
         description: 
-            - This is a template for the enchantment-challenge. $player$ has $progress$ / $target$.
+            - "&2This is a template for the enchanment-challenge. $player$ has $progress$ / $target$."
         target: 300.0
         reward: 200.0
-        reward-message: You have completed the $name$ challenge! You receive $reward$ XP toward your battle-pass.
+        reward-message: "&2You have completed the $name$ challenge! You receive $reward$ XP toward your battle-pass."
         gui-mat: ENCHANTMENT_TABLE
         repeatable: false
         specific-items:
@@ -106,13 +106,13 @@ If you only want to progress this challenge when the player enchants certain ite
 This challenge is progressed simply by the player playing a certain amount of time, measured in minutes. This is a rigorous task to be performed every second by the plugin so the [runtime value in the config]() decides how often (in [ticks](https://minecraft.gamepedia.com/Tick)) the played minutes should be added to the player progress towards the target, but it's always added after the player leaves the server.
 ### Template
 ~~~~yaml
-    challenge$play-time-challenge:
-        name: Example
+challenge$play-time-challenge:
+        name: "&2Example"
         description: 
-            - This is a template for the play-time-challenge. $player$ has $progress$ / $target$ minutes.
+            - "&2This is a template for the play-time-challenge. $player$ has $progress$ / $target$ minutes."
         target: 300.0
         reward: 200.0
-        reward-message: You have completed the $name$ challenge! You receive $reward$ XP toward your battle-pass.
+        reward-message: "&2You have completed the $name$ challenge! You receive $reward$ XP toward your battle-pass."
         gui-mat: WATCH
         repeatable: false
 ~~~~
@@ -122,16 +122,17 @@ This challenge is progressed by the player killing mobs. When the player kills o
 ### Template
 
 ```yaml
-    name: Example
-    description: 
-        - This is a template for the mob-kill-challenge. $player$ has $progress$ / $target$ kills.
-    target: 300.0
-    reward: 200.0
-    reward-message: You have completed the $name$ challenge! You recieve $reward$ XP toward your battle-pass.
-    gui-mat: SULPHUR
-    repeatable: false
-    specific-mobs:
-        - AIR
+challenge$mob-kill-challenge:
+        name: "&2Example"
+        description: 
+            - "&2This is a template for the mob-kill-challenge. $player$ has $progress$ / $target$ kills."
+        target: 300.0
+        reward: 200.0
+        reward-message: "&2You have completed the $name$ challenge! You receive $reward$ XP toward your battle-pass."
+        gui-mat: SULPHUR
+        repeatable: false
+        specific-mobs:
+            - AIR
 ```
 ### Specific Mobs
 
@@ -145,14 +146,14 @@ This challenge is progressed by the player killing another. Each time a player i
 
 ```yaml
 challenge$player-kill-challenge:
-    name: Example
-    description: 
-        - This is a template for the player-kill-challenge. $player$ has $progress$ / $target$ kills.
-    target: 300.0
-    reward: 200.0
-    reward-message: You have completed the $name$ challenge! You recieve $reward$ XP toward your battle-pass.
-    gui-mat: DIAMOND_SWORD
-    repeatable: false
+        name: "&2Example"
+        description: 
+            - "&2This is a template for the player-kill-challenge. $player$ has $progress$ / $target$ kills."
+        target: 300.0
+        reward: 200.0
+        reward-message: "&2You have completed the $name$ challenge! You receive $reward$ XP toward your battle-pass."
+        gui-mat: DIAMOND_SWORD
+        repeatable: false
 ```
 ## Flower Pot Challenge
 
@@ -162,14 +163,14 @@ This challenge is progressed by the player potting a flower. Whenever a flower i
 
 ```yaml
 challenge$flower-pot-challenge:
-    name: Example
-    description: 
-        - This is a template for the flower-pot-challenge. $player$ has potted $progress$ / $target$ flowers.
-    target: 300.0
-    reward: 200.0
-    reward-message: You have completed the $name$ challenge! You receive $reward$ XP toward your battle-pass.
-    gui-mat: RED_ROSE
-    repeatable: false
+        name: "&2Example"
+        description: 
+            - "&2This is a template for the flower-pot-challenge. $player$ has potted $progress$ / $target$ flowers."
+        target: 300.0
+        reward: 200.0
+        reward-message: "&2You have completed the $name$ challenge! You receive $reward$ XP toward your battle-pass."
+        gui-mat: RED_ROSE
+        repeatable: false
 ```
 ## Fishing Challenge
 This challenge is progressed by the player catching fish with a fishing rod. Whenever the player catches a fish, the plugin will register progress towards the target and add it to that player's progress.
@@ -177,12 +178,12 @@ This challenge is progressed by the player catching fish with a fishing rod. Whe
 ### Template
 ```yaml
     challenge$fishing-challenge:
-        name: Example
+        name: "&2Example"
         description:
-            - This is a template for the fishing-challenge. $player$ has caught $progress$ / $target$ fish.
+            - "&2This is a template for the fishing-challenge. $player$ has caught $progress$ / $target$ fish."
         target: 300.0
         reward: 200.0
-        reward-message: You have completed the $name$ challenge! You receive $reward$ XP toward your battle-pass.
+        reward-message: "&2You have completed the $name$ challenge! You receive $reward$ XP toward your battle-pass."
         gui-mat: RAW_FISH
         repeatable: false
         specific-items:
@@ -199,16 +200,16 @@ This challenge is progressed by the player smelting an item in a furnace. Whenev
 
 ```yaml
 challenge$smelting-challenge:
-    name: Example
-    description: 
-        - This is a template for the fishing-challenge. $player$ has caught $progress$ / $target$ fish.
-    target: 300.0
-    reward: 200.0
-    reward-message: You have completed the $name$ challenge! You recieve $reward$ XP toward your battle-pass.
-    gui-mat: IRON_INGOT
-    repeatable: false
-    specific-items: 
-        - AIR
+        name: "&2Example"
+        description: 
+            - "&2This is a template for the smelting-challenge. $player$ has smelted $progress$ / $target$ items."
+        target: 300.0
+        reward: 200.0
+        reward-message: "&2You have completed the $name$ challenge! You receive $reward$ XP toward your battle-pass."
+        gui-mat: IRON_INGOT
+        repeatable: false
+        specific-items: 
+            - AIR
 ```
 ### Specific items
 
@@ -222,16 +223,16 @@ This challenge is progressed by the player crafting an item in the inventory or 
 
 ```yaml
 challenge$crafting-challenge:
-    name: Example
-    description: 
-        - This is a template for the crafting-challenge. $player$ has crafted $progress$ / $target$ items.
-    target: 300.0
-    reward: 200.0
-    reward-message: You have completed the $name$ challenge! You recieve $reward$ XP toward your battle-pass.
-    gui-mat: WORKBENCH
-    repeatable: false
-    specific-items:
-        - AIR
+        name: "&2Example"
+        description: 
+            - "&2This is a template for the crafting-challenge. $player$ has crafted $progress$ / $target$ items."
+        target: 300.0
+        reward: 200.0
+        reward-message: "&2You have completed the $name$ challenge! You receive $reward$ XP toward your battle-pass."
+        gui-mat: WORKBENCH
+        repeatable: false
+        specific-items:
+            - AIR
 ```
 ### Specific items
 
@@ -245,20 +246,20 @@ This challenge is progressed by the player traveling a certain amount of blocks 
 
 ```yaml
 challenge$travel-challenge:
-    name: Example
-    description: 
-        - This is a template for the travel-challenge. $player$ has walked $progress$ / $target$ blocks.
-    target: 300.0
-    reward: 200.0
-    reward-message: You have completed the $name$ challenge! You recieve $reward$ XP toward your battle-pass.
-    gui-mat: LEATHER_BOOTS
-    repeatable: false
-    movement-statistics:
-        - WALK_ONE_CM
+        name: "&2Example"
+        description: 
+            - "&2This is a template for the travel-challenge. $player$ has walked $progress$ / $target$ blocks."
+        target: 300.0
+        reward: 200.0
+        reward-message: "&2You have completed the $name$ challenge! You receive $reward$ XP toward your battle-pass."
+        gui-mat: LEATHER_BOOTS
+        repeatable: false
+        movement-statistics:
+            - WALK_ONE_CM
 ```
 ### Specific statistic
 
-In this challenge, you can and must define what type of movement the plugin should listen for. There are a bunch of different movement-based statistics.
+In this challenge, you can and must define what type of movement the plugin should listen for. There are a bunch of different movement-based statistics to be placed under "movement-statistics".
 
 #### Movement-based Statistics:
 
@@ -278,7 +279,74 @@ In this challenge, you can and must define what type of movement the plugin shou
 | WALK_ONE_CM             | Travel while walking, sprinting or sneaking |
 | WALK_UNDER_WATER_ONE_CM | Travel while walking underwater             |
 
+## Player Damage Challenge
+
+This challenge is progressed by the player getting damaged by various vanilla causes. As the player receives damage, they will be granted the **final** amount (meaning that armor and potion effects **will** apply towards the amount of added progress).
+
+### Template
+
+```yaml
+challenge$player-damage-challenge:
+    name: "&2Example"
+    description: 
+        - "&2This is a template for the player-damage-challenge. $player$ has taken $progress$ / $target$ points of damage."
+    target: 300.0
+    reward: 200.0
+    reward-message: "&2You have completed the $name$ challenge! You receive $reward$ XP toward your battle-pass."
+    gui-mat: ROTTEN_FLESH
+    repeatable: false
+    capped: true
+    damage-causes:
+    - AIR
+```
+### Specific causes
+
+If you only want to progress this challenge when the player takes damage in a certain way, there is a String List located at the bottom of the Player Damage properties named "damage-causes". If you intend the challenge to be progressed every time the player takes ANY type, simply write AIR as the only entry into the list. Otherwise, add [the DamageCause](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/event/entity/EntityDamageEvent.DamageCause.html) you wish the player to cause.
+
+### Capping damage
+
+The "capped"-section, explains whether or not the added progress should be capped at zero health or if it should be the total damage value. Example: Player jumps from a height that gives player 170 damage. Player has a total of 14 health (7 hearts) and therefore dies since 170 - 14 < 0. If "capped" is true, then the player will receive 170 progress towards the challenge. If "capped" is false, then the player will receive 14 progress, since that was the amount of actual health subtracted.
+
+## Player Death Challenge
+
+This challenge is progressed by the player dying. Anytime a player dies, 1 point of progress is added towards the Player Death Challenge. 
+
+### Template
+
+```yaml
+challenge$player-death-challenge:
+    name: "&2Example"
+    description: 
+        - "&2This is a template for the player-death-challenge. $player$ has died $progress$ / $target$ times."
+    target: 300.0
+    reward: 200.0
+    reward-message: "&2You have completed the $name$ challenge! You receive $reward$ XP toward your battle-pass."
+    gui-mat: SKULL_ITEM
+    repeatable: false
+```
+# Dependency Challenges
+
+The challenges below are all dependent on other plugins and are therefore purely optional. To run each of these challenges, their retrospective plugin **must** be present in the server, although you can set them up without it, albeit without much function.
+
+## Vote Challenge
+
+This challenge ties in with the [Votifier](https://dev.bukkit.org/projects/votifier)-plugin by [_ForgeUser7829585](https://dev.bukkit.org/members/_ForgeUser7829585/reputation) and its VotifierEvent. VotifierEvent is run every time a player votes on your server and adds 1 progress towards the Vote Challenge for each vote. This can be done offline and online. 
+
+### Template
+
+```yaml
+challenge$vote-challenge:
+    name: "&2Example"
+    description: 
+        - "&2This is a template for the vote-challenge. $player$ has voted $progress$ / $target$ times."
+    target: 300.0
+    reward: 200.0
+    reward-message: "&2You have completed the $name$ challenge! You receive $reward$ XP toward your battle-pass."
+    gui-mat: BEACON
+    repeatable: false
+```
 # Syntax
+
 These are keywords that you are able to use within the relevant section. You can also use ChatColor on top of everything.
 
 | Syntax     | Translations                                                 |
