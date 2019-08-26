@@ -255,8 +255,6 @@ challenge$travel-challenge:
     repeatable: false
     movement-statistics:
         - WALK_ONE_CM
-        - CROUCH_ONE_CM
-        - SPRINT_ONE_CM
 ```
 ### Specific statistic
 
@@ -264,21 +262,21 @@ In this challenge, you can and must define what type of movement the plugin shou
 
 #### Movement-based Statistics:
 
-| Statistics              | Descriptions                    |
-| ----------------------- | ------------------------------- |
-| BOAT_ONE_CM             | Travel in a boat                |
-| CLIMB_ONE_CM            | Travel by climbing              |
-| CROUCH_ONE_CM           | Travel while sneaking           |
-| FALL_ONE_CM             | Travel while falling            |
-| FLY_ONE_CM              | Travel while flying             |
-| HORSE_ONE_CM            | Travel while riding on a horse  |
-| MINECART_ONE_CM         | Travel in a minecart            |
-| PIG_ONE_CN              | Travel while riding on a pig    |
-| SPRINT_ONE_CM           | Travel while sprinting          |
-| SWIM_ONE_CM             | Travel while swimming           |
-| WALK_ON_WATER_ONE_CM    | Travel while walking on water   |
-| WALK_ONE_CM             | Travel while walking            |
-| WALK_UNDER_WATER_ONE_CM | Travel while walking underwater |
+| Statistics              | Descriptions                                |
+| ----------------------- | ------------------------------------------- |
+| BOAT_ONE_CM             | Travel in a boat                            |
+| CLIMB_ONE_CM            | Travel by climbing                          |
+| CROUCH_ONE_CM           | Travel while sneaking                       |
+| FALL_ONE_CM             | Travel while falling                        |
+| FLY_ONE_CM              | Travel while flying                         |
+| HORSE_ONE_CM            | Travel while riding on a horse              |
+| MINECART_ONE_CM         | Travel in a minecart                        |
+| PIG_ONE_CN              | Travel while riding on a pig                |
+| SPRINT_ONE_CM           | Travel while sprinting                      |
+| SWIM_ONE_CM             | Travel while swimming                       |
+| WALK_ON_WATER_ONE_CM    | Travel while walking on water               |
+| WALK_ONE_CM             | Travel while walking, sprinting or sneaking |
+| WALK_UNDER_WATER_ONE_CM | Travel while walking underwater             |
 
 # Syntax
 These are keywords that you are able to use within the relevant section. You can also use ChatColor on top of everything.
