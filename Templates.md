@@ -179,11 +179,12 @@ max-battlepasses: 9.0
 active-battlepasses:
     0:
         battlepass-settings:
-            name: Free BattlePass
+            name: "&2Free BattlePass"
             description:
+                - "&2Tier $tier$ / 50
             missing-perm-description:
-                - "You do not own this BattlePass"
-                - "You can buy it at www.ourstore.com"
+                - "&2You do not own this BattlePass"
+                - "&2You can buy it at www.ourstore.com"
             missing-perm-gui-mat: BARRIER
             permission: 
             enchanted: false
@@ -193,21 +194,22 @@ active-battlepasses:
         recompile-tiers: true
         recompile-settings:
             default-tiercap: 200.0
-            default-name: $tier$.
+            default-name: "&2$tier$."
             default-description:
-                - Gives you nothing
+                - "&2Gives you nothing"
             default-gui-mat: GOLD_BLOCK
             default-locked-mat: BARRIER
             default-reward: 'bppoof $player$'
-            default-reward-message: You have recieved absolutely nothing for completing this challenge.
+            default-reward-message: "&2You completed level $tier$ in the $pass$!"
         tiers:
     8:
         battlepass-settings:
-            name: Premium BattlePass
-            description: 
+            name: "&2Premium BattlePass"
+            description:
+                - "&2Tier $tier$ / 50
             missing-perm-description:
-                - "You do not own this BattlePass"
-                - "You can buy it at www.ourstore.com"
+                - "&2You do not own this BattlePass"
+                - "&2You can buy it at www.ourstore.com"
             missing-perm-gui-mat: BARRIER
             permission: bp.premium
             enchanted: false
@@ -217,21 +219,21 @@ active-battlepasses:
         recompile-tiers: true
         recompile-settings:
             default-tiercap: 200.0
-            default-name: $tier$.
+            default-name: "&2$tier$."
             default-description: 
-                - Gives you nothing
+                - "&2Gives you nothing"
             default-gui-mat: GOLD_BLOCK
             default-locked-mat: BARRIER
             default-reward: 'bppoof $player$'
-            default-reward-message: You completed level $tier$ in the $pass$!
+            default-reward-message: "&2You completed level $tier$ in the $pass$!"
         tiers:
 battlepass-template:
         battlepass-settings:
             name: BattlePass
             description: 
             missing-perm-description:
-            - "You do not own this BattlePass"
-            - "You can buy it at www.ourstore.com"
+            - "&2You do not own this BattlePass"
+            - "&2You can buy it at www.ourstore.com"
             missing-perm-gui-mat: BARRIER
             permission: 
             enchanted: false
@@ -243,11 +245,11 @@ battlepass-template:
             default-tiercap: 200.0
             default-name: $tier$.
             default-description: 
-                - Gives you nothing
+                - "&2Gives you nothing"
             default-gui-mat: GOLD_BLOCK
             default-locked-mat: BARRIER
             default-reward: 'bbpoof $player$'
-            default-reward-message: You completed level $tier$ in the $pass$!
+            default-reward-message: "&2You completed level $tier$ in the $pass$!"
         tiers:
 ```
 # config.yml
