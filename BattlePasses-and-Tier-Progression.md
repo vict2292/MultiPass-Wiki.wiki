@@ -70,6 +70,6 @@ These are keywords that you are able to use within the relevant section. You can
 
 | Syntax  | Translations |
 | ------------- | ------------- |
-| $player$  | The display name of the player viewing the tier. |
-| $tier$  | The tier number. Quality of life. |
+| %player% | The display name of the player viewing the tier. |
+| %tier% | The tier number. Quality of life. |
 ***

@@ -83,7 +83,12 @@ The message which will be sent to the player upon correct execution. ChatColor c
 
 ###### "message":
 
-The message which will be sent to the player upon correct execution. ChatColor can be applied.
+The message which will be sent to the player upon correct execution. ChatColor can be applied. Below syntax can be applied.
+###### <u>Syntax:</u>
+
+| Syntax    | Translations       |
+| --------- | ------------------ |
+| %periods% | The chosen periods |
 
 ###### "no-periods-granted":
 
@@ -139,8 +144,16 @@ The message which will be sent to the casting player upon incorrect execution. C
 
 ###### "missing-permission":
 
-The message which will be sent to the casting player upon the other player missing permission. Can use [tier syntax]().
+The message which will be sent to the casting player upon the other player missing permission. Can use syntax.
 
 ###### "battle-pass-id-not-found:"
 
 The message sent to the casting player when the BattlePass ID provided does not exist.
+
+##### <u>Syntax:</u>
+
+| Syntax    | Translations                  |
+| --------- | ----------------------------- |
+| %player%  | The targeted players          |
+| %pass%    | The name of the provided pass |
+| %pass-id% | The ID of the provided pass   |
