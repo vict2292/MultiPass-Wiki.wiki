@@ -25,7 +25,7 @@ This is the target amount to complete the challenge. See [All Challenges](#all-c
 ### "reward-message":
 The message will be relayed to the player completing the challenge upon completion. It can be either a title or a chat message determined on the [config entry](). The relevant syntax can be applied here.
 ### "gui-mat":
-The [Material](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html) will be used in the GUI to illustrate this challenge. Must be all uppercase.
+The [Material](https://helpch.at/docs/1.8/org/bukkit/Material.html) will be used in the GUI to illustrate this challenge. Must be all uppercase.
 ### "repeatable":
 It must be either true or false. This determines whether or not the challenge will be able to be continuously beaten after completion, thereby creating an always completable challenge, although it will still be reset upon [rotation time](https://github.com/vict2292/BattlePass/wiki/Configs#runnable-and-rotations).
 ### Specifics and unique entries
@@ -51,7 +51,7 @@ This challenge is progressed by the player breaking a block. Each time a block i
             - AIR
 ~~~~
 ### Specific materials
-If you only want to progress this challenge when the player breaks certain blocks, there is a String List located at the bottom of the Block Break Challenge properties named "specific-items". If you intend the challenge to be progressed every time the player breaks ANY block, simply write AIR as the only entry into the list. Otherwise, add [the Materials](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html) you wish the player to destroy.
+If you only want to progress this challenge when the player breaks certain blocks, there is a String List located at the bottom of the Block Break Challenge properties named "specific-items". If you intend the challenge to be progressed every time the player breaks ANY block, simply write AIR as the only entry into the list. Otherwise, add [the Materials](https://helpch.at/docs/1.8/org/bukkit/Material.html) you wish the player to destroy.
 ## Block Place Challenge
 This challenge is progressed by the player placing a block. Each time a block is placed, the plugin will register one progress towards the target and add it to that player's progress.
 ### Template
@@ -69,7 +69,7 @@ challenge$block-place-challenge:
             - AIR
 ~~~~
 ### Specific materials
-If you only want to progress this challenge when the player places certain blocks, there is a String List located at the bottom of the Block Place Challenge properties named "specific-items". If you intend the challenge to be progressed every time the player places ANY block, simply write AIR as the only entry into the list. Otherwise, add [the Materials](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html) you wish the player to place.
+If you only want to progress this challenge when the player places certain blocks, there is a String List located at the bottom of the Block Place Challenge properties named "specific-items". If you intend the challenge to be progressed every time the player places ANY block, simply write AIR as the only entry into the list. Otherwise, add [the Materials](https://helpch.at/docs/1.8/org/bukkit/Material.html) you wish the player to place.
 ## Level Gain Challenge
 This challenge is progressed by the player gaining and progressing a level with the in-game XP (not to be confused with gaining tiers or any other plugin-based level gain). When a player levels up, the plugin will register one progress towards the target and add it to that player's progress.
 ### Template
@@ -101,7 +101,7 @@ challenge$enchanment-challenge:
              - AIR
 ~~~~
 ### Specific items
-If you only want to progress this challenge when the player enchants certain items, there is a String List located at the bottom of the Enchantment Challenge properties named "specific-items". If you intend the challenge to be progressed every time the player enchants ANY items, simply write AIR as the only entry into the list. Otherwise, add [the Materials](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html) you wish the player to enchant.
+If you only want to progress this challenge when the player enchants certain items, there is a String List located at the bottom of the Enchantment Challenge properties named "specific-items". If you intend the challenge to be progressed every time the player enchants ANY items, simply write AIR as the only entry into the list. Otherwise, add [the Materials](https://helpch.at/docs/1.8/org/bukkit/Material.html) you wish the player to enchant.
 ## Play Time Challenge
 This challenge is progressed simply by the player playing a certain amount of time, measured in minutes. This is a rigorous task to be performed every second by the plugin so the [runtime value in the config]() decides how often (in [ticks](https://minecraft.gamepedia.com/Tick)) the played minutes should be added to the player progress towards the target, but it's always added after the player leaves the server.
 ### Template
@@ -190,7 +190,7 @@ This challenge is progressed by the player catching fish with a fishing rod. Whe
             - AIR
 ```
 ### Specific items
-If you only want to progress this challenge when the player catches certain items, there is a String List located at the bottom of the Fishing Challenge properties named "specific-items". If you intend the challenge to be progressed every time the player catches ANY item, simply write AIR as the only entry into the list. Otherwise, add [the Material](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html) you wish the player to catch.
+If you only want to progress this challenge when the player catches certain items, there is a String List located at the bottom of the Fishing Challenge properties named "specific-items". If you intend the challenge to be progressed every time the player catches ANY item, simply write AIR as the only entry into the list. Otherwise, add [the Material](https://helpch.at/docs/1.8/org/bukkit/Material.html) you wish the player to catch.
 
 ## Smelting Challenge
 
@@ -213,7 +213,7 @@ challenge$smelting-challenge:
 ```
 ### Specific items
 
-If you only want to progress this challenge when the player smelts certain items, there is a String List located at the bottom of the Smelting Challenge properties named "specific-items". If you intend the challenge to be progressed every time the player smelts ANY item, simply write AIR as the only entry into the list. Otherwise, add [the Material](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html) you wish the player to smelt.
+If you only want to progress this challenge when the player smelts certain items, there is a String List located at the bottom of the Smelting Challenge properties named "specific-items". If you intend the challenge to be progressed every time the player smelts ANY item, simply write AIR as the only entry into the list. Otherwise, add [the Material](https://helpch.at/docs/1.8/org/bukkit/Material.html) you wish the player to smelt.
 
 ## Crafting Challenge
 
@@ -236,7 +236,7 @@ challenge$crafting-challenge:
 ```
 ### Specific items
 
-If you only want to progress this challenge when the player crafts certain items, there is a String List located at the bottom of the Crafting Challenge properties named "specific-items". If you intend the challenge to be progressed every time the player crafts ANY item, simply write AIR as the only entry into the list. Otherwise, add [the Material](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html) you wish the player to craft.
+If you only want to progress this challenge when the player crafts certain items, there is a String List located at the bottom of the Crafting Challenge properties named "specific-items". If you intend the challenge to be progressed every time the player crafts ANY item, simply write AIR as the only entry into the list. Otherwise, add [the Material](https://helpch.at/docs/1.8/org/bukkit/Material.html) you wish the player to craft.
 
 ## Travel Challenge
 
