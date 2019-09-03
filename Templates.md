@@ -290,7 +290,7 @@ battlepass-template:
                 - "&2Gives you nothing"
             default-gui-mat: GOLD_BLOCK
             default-locked-mat: BARRIER
-            default-reward: 'bbpoof %player%'
+            default-reward: 'bppoof %player%'
             default-reward-message: "&2You completed level %tier% in the %pass%!"
         tiers:
 ```
