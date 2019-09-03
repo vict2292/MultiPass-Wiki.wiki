@@ -52,8 +52,8 @@ The message sent to \<player> after command execution. ChatColor can be applied 
 
 | Syntax         | Translations                 |
 | -------------- | ---------------------------- |
-| $add-progress$ | The added amount of progress |
-| $target$       | The target player            |
+| %add-progress% | The added amount of progress |
+| %target%       | The target player            |
 
 ### /bppoof
 
