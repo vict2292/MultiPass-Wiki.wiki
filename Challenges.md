@@ -38,17 +38,18 @@ These are all the challenges that you can put in the active daily or weekly pool
 This challenge is progressed by the player breaking a block. Each time a block is broken, the plugin will register one progress towards the target and add it to that player's progress.
 ### Template
 ~~~~yaml
-    challenge$block-break-challenge:
-        name: "&2Example"
-        description: 
-            - "&2This is a template for a blockbreakchallenge. $player$ has $progress$ / $target$."
-        target: 300.0
-        reward: 200.0
-        reward-message: "&2You have completed the $name$ challenge! You receive $reward$ XP toward your battle-pass."
-        gui-mat: STONE_PICKAXE
-        repeatable: false
-        specific-items:
-            - AIR
+  challenge$block-break-challenge:
+    name: '&2Example'
+    description:
+    - '&2This is a template for a blockbreakchallenge. %player% has %progress% / %target%.'
+    target: 300.0
+    reward: 200.0
+    reward-message: '&2You have completed the %name% challenge! You receive %reward%
+      XP toward your battle-pass.'
+    gui-mat: STONE_PICKAXE
+    repeatable: false
+    specific-items:
+    - AIR
 ~~~~
 ### Specific materials
 If you only want to progress this challenge when the player breaks certain blocks, there is a String List located at the bottom of the Block Break Challenge properties named "specific-items". If you intend the challenge to be progressed every time the player breaks ANY block, simply write AIR as the only entry into the list. Otherwise, add [the Materials](https://helpch.at/docs/1.8/org/bukkit/Material.html) you wish the player to destroy.
