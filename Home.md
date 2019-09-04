@@ -19,4 +19,4 @@ Use https://www.digminecraft.com/lists/color_list_pc.php for a list of Minecraft
 * Not indenting properly. Make sure that the entry below another must be 6 spaces in (1 tab with Notepad++)
 * Using illegal symbols. There are some symbols that require quotations around them much like color codes
 # Still have issues?
-If you run into any issue with the plugin, such as bugs or errors, always feel free to [make an issue](https://notepad-plus-plus.org/download/v7.7.1.html), after reviewing the FAQ.
+If you run into any issue with the plugin, such as bugs or errors, always feel free to [make an issue](https://notepad-plus-plus.org/download/v7.7.1.html), after reviewing the FAQ, or add me on Discord (skype4lifefuccdiscord#9410).
