@@ -1,7 +1,7 @@
 # Introduction
 This page contains everything that has to do with BattlePass and Tier Progression uses the "tiers.yml" file.
 # Creating and configuring the BattlePass
-Opening the "tiers.yml" file is going to greet you with two default BattlePasses. We are now going through their properties, as to make them yours or create one yourself
+Opening the "tiers.yml" file is going to greet you with two default BattlePasses. We are now going through their properties, as to make them yours or create one yourself. They can be deleted at any time, however, be careful as to not delete any entries above that.
 ## Setting "max-battlepasses" and getting ID
 The "max-battlepasses"-section at the top is important to registering BattlePasses since a given ID to a BattlePass will not show in-game if it is greater than the index of the "max-battlepasses" (meaning you can create BattlePass 0 to 8 with "max-battlepasses" being 9). It must be unique and no other BattlePasses may share that ID.
 
