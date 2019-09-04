@@ -399,6 +399,8 @@ These are keywords that you are able to use within the relevant section. You can
 | %name%     | The name of the challenge.                                   |
 | %reward%   | The reward command of the challenge.                         |
 
+# Example - Adding a Block Break Challenge:
+In this gif below, I showcase a scenario in which I add the Block Break Challenge to the daily challenges and configure it:
 
 # FAQ
 
