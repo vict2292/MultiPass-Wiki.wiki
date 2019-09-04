@@ -385,6 +385,8 @@ challenge$vote-challenge:
         gui-mat: BEACON
         repeatable: false
 ```
+# Example Adding a Block Break Challenge to the daily rotation
+
 # Syntax
 
 These are keywords that you are able to use within the relevant section. You can also use ChatColor on top of everything.
