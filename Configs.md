@@ -68,11 +68,11 @@ The amount of time it takes for the title to fade in.
 
 ### "show-time":
 
-The amount of time the title is active after fade in, before it fades out.
+The amount of time the title is active after fade-in before it fades out.
 
 ### "fade-out-time":
 
-The amount of the the title takes to fade out.
+The amount of time the title takes to fade out.
 
 # Commands continued...
 
