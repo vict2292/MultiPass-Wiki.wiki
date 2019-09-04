@@ -76,4 +76,4 @@ The amount of time the title takes to fade out.
 
 # Commands continued...
 
-Check out the [commands page]() for a guide of the "commands"-section of the "config.yml" file.
+Check out the [commands page](https://github.com/vict2292/MultiPass/wiki/Commands) for a guide of the "commands"-section of the "config.yml" file.
