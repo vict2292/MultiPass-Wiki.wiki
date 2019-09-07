@@ -364,6 +364,68 @@ This challenge is progressed by the player eating or drinking an item. Anytime a
 
 ### Specific items
 If you only want to progress this challenge when the player catches consumes certain items, there is a String List located at the bottom of the Consume Challenge properties named "specific-items". If you intend the challenge to be progressed every time the player consumes ANY item, simply write AIR as the only entry into the list. Otherwise, add [the Material](https://helpch.at/docs/1.8/org/bukkit/Material.html) you wish the player to consume.
+
+## Chat Challenge
+
+This challenge is progressed by the player writing a message in chat (no commands). Anytime a player does so, 1 point of progress is added to their BattlePass progress.
+
+### Template
+
+```yaml
+  challenge$chat-challenge:
+    name: "&2Example"
+    description:
+      - "&2This is a template for the chat-challenge. %player% has chatted %progress% / %target% times."
+    target: 300.0
+    reward: 200.0
+    reward-message: "&2You have completed the %name% challenge! You receive %reward% XP toward your battle-pass."
+    gui-mat: PAPER
+    repeatable: false
+```
+
+## Milking Challenge
+
+This challenge is progressed by the player milking a cow. Anytime a player does so, 1 point of progress is added to their BattlePass progress.
+
+### Template
+
+```yaml
+challenge$milking-challenge:
+    name: "&2Example"
+    description:
+      - "&2This is a template for the milking-challenge. %player% has milked %progress% / %target% cows."
+    target: 300.0
+    reward: 200.0
+    reward-message: "&2You have completed the %name% challenge! You receive %reward% XP toward your battle-pass."
+    gui-mat: MILK_BUCKET
+    repeatable: false
+```
+
+## Shearing Challenge
+
+This challenge is progressed by the player shearing a Mushroom Cow or Sheep. Anytime a player does so, 1 point of progress is added to their BattlePass progress.
+
+### Template
+
+```yaml
+    challenge$shearing-challenge:
+    name: "&2Example"
+    description:
+      - "&2This is a template for the shearing-challenge. %player% has sheared %progress% / %target% sheep."
+    target: 300.0
+    reward: 200.0
+    reward-message: "&2You have completed the %name% challenge! You receive %reward% XP toward your battle-pass."
+    gui-mat: WOOL
+    repeatable: false
+    specific-mobs:
+        - SHEEP
+        - MUSHROOM_COW
+```
+
+### Specific items
+
+If you only want to progress this challenge when the player shears a certain mob, there is a String List located at the bottom of the Shearing Challenge properties named "specific-mobs". If you intend the challenge to be progressed every time the player shears any mob, write SHEEP and MUSHROOM_COW into the list. If not, remove them accordingly to what you want the player to shear.
+
 # Dependency Challenges
 
 The challenges below are all dependent on other plugins and are therefore purely optional. To run each of these challenges, their retrospective plugin **must** be present in the server, although you can set them up without it, albeit without much function.
