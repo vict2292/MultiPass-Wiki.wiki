@@ -54,6 +54,10 @@ The message sent to \<player> after command execution. ChatColor can be applied 
 | -------------- | ---------------------------- |
 | %add-progress% | The added amount of progress |
 | %target%       | The target player            |
+| %pass%         | The name of the targetted BattlePass |
+| %pass-id%      | The ID of the BattlePasses   |
+| %tier%         | The current tier of the target player |
+| %progress%     | The current player progress (after activation) |
 
 ### /bppoof
 
