@@ -13,6 +13,7 @@ These are all the different challenge slots, which is where you will be placing 
 # Creating and configuring Challenges
 Now that we know where the challenges are supposed to go, we can proceed by creating some. Under [All Challenges](#all-challenges), you will find all of the configuration sections of each challenge. 
 ![](https://media.giphy.com/media/jO1qnYfFnhac1P3ySS/giphy.gif)
+
 Here we will explore the properties of the challenge:
 ## Challenge Type
 While this may easily be confused with the name of the challenge, this is a value that MUST remain untouched. This is an identifier for the plugin to see that a certain challenge event must be checked and it's, therefore, crucial that they are not switched around or messed with at all. This challenge type is written as "challenge$CHALLENGETYPENAME" and must be directly underneath [the "slots"-section of the challenge periods](#slots) (Example: the Block Break Challenge's challenge type is called "challenge$block-break-challenge".) after which all of the challenge properties must be located beneath that (For example, the path for the Block Break Challenge as a daily challenge in the 3rd slot should be: "daily.slots.2.challenge$block-break-challenge).
